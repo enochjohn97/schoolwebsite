@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ageji Life Skills Academy — A virtual education platform equipping children ages 6–17 with globally demanded soft skills." />
+  <title>Ageji Life Skills Academy (ALSA)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+
+      <div class="nav-logo" aria-label="Go to homepage">
+        <div class="nav-logo-icon" aria-hidden="true">🌳</div>
+        <div class="nav-logo-text">
+          <div class="brand">AGEJI</div>
+          <div class="sub">Life Skills Academy</div>
+        </div>
+      </div>
+
+      <div class="nav-links" role="menubar">
+        <button class="nav-link" data-page="home"       role="menuitem">Home</button>
+        <button class="nav-link" data-page="about"      role="menuitem">About</button>
+        <button class="nav-link" data-page="curriculum" role="menuitem">Curriculum</button>
+        <button class="nav-link" data-page="pathways"   role="menuitem">Pathways</button>
+        <button class="nav-link" data-page="pricing"    role="menuitem">Pricing</button>
+        <button class="btn-primary" id="nav-enroll-btn">Enroll Now</button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       MAIN CONTENT — page sections
+       JS adds/removes .active to show the correct one
+  ══════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <section class="page-section" id="page-home"       aria-labelledby="home-title"></section>
+    <section class="page-section" id="page-about"      aria-labelledby="about-title"></section>
+    <section class="page-section" id="page-curriculum" aria-labelledby="curriculum-title"></section>
+    <section class="page-section" id="page-pathways"   aria-labelledby="pathways-title"></section>
+    <section class="page-section" id="page-pricing"    aria-labelledby="pricing-title"></section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       ENROLLMENT MODAL
+  ══════════════════════════════════════════ -->
+  <div id="modal-overlay" role="dialog" aria-modal="true" aria-label="Enrollment form">
+    <div class="modal-box">
+      <div id="modal-content">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <!-- Populated by app.js -->
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       SCRIPTS
+  ══════════════════════════════════════════ -->
+  <script src="app.js"></script>
+
+</body>
+</html>
